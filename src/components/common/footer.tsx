@@ -2,18 +2,27 @@ import { NavLink } from "react-router";
 
 export function Footer() {
   return (
-    <footer className="bg-gray-50 border-t border-gray-200 mt-auto">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-gray-500 text-center sm:text-left">
-            © {new Date().getFullYear()} MyApp. All rights reserved.
-          </p>
+    <footer className="border-t border-gray-200 bg-white">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <div className="flex flex-col items-center gap-2 text-center">
+          <NavLink
+            to="/"
+            className="text-xl font-bold tracking-tight"
+          >
+            <span className="text-orange-600">Paul</span>
+            <span className="text-gray-900"> John</span>
+          </NavLink>
 
-          <nav className="flex items-center space-x-6">
-            <NavLink to="/" className="text-sm text-gray-600 hover:text-gray-900 transition-colors">Home</NavLink>
-            <NavLink to="/about" className="text-sm text-gray-600 hover:text-gray-900 transition-colors">About</NavLink>
-            <NavLink to="/contact" className="text-sm text-gray-600 hover:text-gray-900 transition-colors">Contact</NavLink>
-          </nav>
+          <p className="text-sm text-gray-500">
+            IT Student & Web Developer
+          </p>
+        </div>
+
+        {/* Bottom */}
+        <div className="mt-10 border-t border-gray-100 pt-6 text-center">
+          <p className="text-xs text-gray-400">
+            © {new Date().getFullYear()} Paul. All rights reserved.
+          </p>
         </div>
       </div>
     </footer>
